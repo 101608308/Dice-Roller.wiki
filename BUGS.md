@@ -1,0 +1,3 @@
+- Does not take a "yes" input for the dice rolling again (1)
+- Dice shape not square (2)
+- No loading screen (3)
