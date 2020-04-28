@@ -1,0 +1,5 @@
+- UI option (1)
+- Two dices - aggregation (2)
+- make .exe (3)
+- Code documentation (5)
+- GUI addition (4)
